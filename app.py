@@ -9,7 +9,6 @@ model = joblib.load("model/student_performance_model.pkl")
 # Page configuration
 st.set_page_config(
     page_title="Student Performance Prediction",
-    page_icon="🎓",
     layout="centered"
 )
 
